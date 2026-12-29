@@ -4,8 +4,6 @@ import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 import models.CreateTokenBody;
 
-import javax.security.auth.login.CredentialException;
-
 import static io.restassured.RestAssured.given;
 
 public class RestfulBookerClient {

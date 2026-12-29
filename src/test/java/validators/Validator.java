@@ -6,8 +6,7 @@ import static io.restassured.module.jsv.JsonSchemaValidator.matchesJsonSchemaInC
 import static org.hamcrest.Matchers.equalTo;
 
 public class Validator {
-    private Response response;
-    private String root = "";
+    private final Response response;
 
     public Validator(Response response) {
         this.response = response;
